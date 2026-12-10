@@ -14,6 +14,24 @@ Responsive UI: User-friendly interface built with Bootstrap.
 Database Management: MongoDB and Mongoose for storing and managing application data.
 <img width="1892" height="906" alt="wan" src="https://github.com/user-attachments/assets/44700323-f4d3-44d8-a997-defd77050f4b" />
 
+🔒 Security & Best Practices
+Environment variables are used to protect sensitive configuration.
+Authentication is implemented using Passport.js.
+Authorization middleware protects listing ownership.
+Server-side validation helps maintain data integrity.
+Sensitive credentials are excluded from Git using .gitignore.
+<img width="1917" height="981" alt="image" src="https://github.com/user-attachments/assets/94be2ecd-46d2-44c2-bb47-71b63bcd155f" />
+
+💡 Key Learning Outcomes
+Through this project, I gained practical experience in:
+Developing full-stack applications using Node.js and Express.js.
+Designing RESTful routes and implementing CRUD operations.
+Integrating MongoDB with Mongoose.
+Implementing authentication and authorization.
+Managing sessions and application middleware.
+Building dynamic web pages using EJS.
+Debugging and managing backend application workflows.
+
 ## 🛠️ Tech Stack
 **Frontend**
 - HTML5
@@ -45,40 +63,6 @@ Database Management: MongoDB and Mongoose for storing and managing application d
 - Method Override
 - Connect Flash
 - MVC Architecture
-WanderLust/
-│
-├── controllers/
-│   ├── listings.js
-│   ├── reviews.js
-│   └── users.js
-│
-├── models/
-│   ├── listing.js
-│   ├── review.js
-│   └── user.js
-│
-├── routes/
-│   ├── listing.js
-│   ├── review.js
-│   └── user.js
-│
-├── views/
-│   ├── includes/
-│   ├── layouts/
-│   ├── listings/
-│   └── users/
-│
-├── public/
-│   ├── css/
-│   └── js/
-│
-├── utils/
-├── middleware.js
-├── cloudConfig.js
-├── app.js
-├── schema.js
-├── package.json
-└── README.md
 
 
 
