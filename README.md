@@ -20,7 +20,6 @@ Authentication is implemented using Passport.js.
 Authorization middleware protects listing ownership.
 Server-side validation helps maintain data integrity.
 Sensitive credentials are excluded from Git using .gitignore.
-<img width="1917" height="981" alt="image" src="https://github.com/user-attachments/assets/94be2ecd-46d2-44c2-bb47-71b63bcd155f" />
 
 💡 Key Learning Outcomes
 Through this project, I gained practical experience in:
@@ -31,6 +30,7 @@ Implementing authentication and authorization.
 Managing sessions and application middleware.
 Building dynamic web pages using EJS.
 Debugging and managing backend application workflows.
+<img width="1917" height="981" alt="image" src="https://github.com/user-attachments/assets/94be2ecd-46d2-44c2-bb47-71b63bcd155f" />
 
 ## 🛠️ Tech Stack
 **Frontend**
