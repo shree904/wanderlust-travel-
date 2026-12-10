@@ -2,10 +2,8 @@
 Discover, plan, and share unforgettable travel adventures around the world.
 
 Wanderlust is a full-stack web application designed for travelers to explore, create, and manage unique destination listings and accommodations worldwide. Inspired by platforms like Airbnb, it offers a seamless experience for users to discover their next getaway.
-<img width="1892" height="906" alt="wan" src="https://github.com/user-attachments/assets/44700323-f4d3-44d8-a997-defd77050f4b" />
 
 ✨ Key Features
-
 User Authentication: Secure user registration and login using Passport.js and session-based authentication.
 Property Listings: Browse and explore available travel accommodations.
 Create & Manage Listings: Authenticated users can create, edit, and delete their own listings.
@@ -14,6 +12,7 @@ Review & Rating System: Users can share feedback and ratings on property listing
 CRUD Operations: Complete Create, Read, Update, and Delete functionality.
 Responsive UI: User-friendly interface built with Bootstrap.
 Database Management: MongoDB and Mongoose for storing and managing application data.
+<img width="1892" height="906" alt="wan" src="https://github.com/user-attachments/assets/44700323-f4d3-44d8-a997-defd77050f4b" />
 
 ## 🛠️ Tech Stack
 **Frontend**
