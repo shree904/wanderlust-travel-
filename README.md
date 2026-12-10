@@ -45,6 +45,40 @@ Database Management: MongoDB and Mongoose for storing and managing application d
 - Method Override
 - Connect Flash
 - MVC Architecture
+WanderLust/
+│
+├── controllers/
+│   ├── listings.js
+│   ├── reviews.js
+│   └── users.js
+│
+├── models/
+│   ├── listing.js
+│   ├── review.js
+│   └── user.js
+│
+├── routes/
+│   ├── listing.js
+│   ├── review.js
+│   └── user.js
+│
+├── views/
+│   ├── includes/
+│   ├── layouts/
+│   ├── listings/
+│   └── users/
+│
+├── public/
+│   ├── css/
+│   └── js/
+│
+├── utils/
+├── middleware.js
+├── cloudConfig.js
+├── app.js
+├── schema.js
+├── package.json
+└── README.md
 
 
 
