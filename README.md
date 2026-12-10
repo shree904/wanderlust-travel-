@@ -16,16 +16,37 @@ Responsive UI: User-friendly interface built with Bootstrap.
 Database Management: MongoDB and Mongoose for storing and managing application data.
 
 ## 🛠️ Tech Stack
-**Frontend:**
-- HTML5, CSS3, JavaScript
-- EJS (Embedded JavaScript templates)
-- Bootstrap / Tailwind CSS for styling
-  
-**Backend:**
-- Node.js & Express.js
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- EJS (Embedded JavaScript Templates)
+- Bootstrap (if used)
 
-**Database:**
-- MongoDB & Mongoose ODM
+**Backend**
+- Node.js
+- Express.js
 
-**Authentication & Security:**
-- Passport.js for session-based authentication
+**Database**
+- MongoDB
+- Mongoose ODM
+
+**Authentication & Authorization**
+- Passport.js
+- Express Session
+- Custom Authorization Middleware
+
+**Development Tools**
+- Git & GitHub
+- VS Code
+- npm
+
+**Additional Technologies**
+- RESTful APIs
+- Method Override
+- Connect Flash
+- MVC Architecture
+
+
+
+
